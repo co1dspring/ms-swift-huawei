@@ -1,5 +1,8 @@
 # SWIFT (Scalable lightWeight Infrastructure for Fine-Tuning)
 
+> **Training delivery branch**: `training-30k-dpo-v4.6.2` is based on upstream ms-swift **v4.6.2** (commit `4e79e7c13db1a17cd56b1bfc931c9b52e29f635`); the framework source is unmodified. It adds our 30K DPO training scripts, configs, data and initial-weight notes under [`training/`](training/README.md). The `main` branch tracks upstream development (`5.0.0.dev`).
+
+
 <p align="center">
     <br>
     <img src="asset/banner.png"/>

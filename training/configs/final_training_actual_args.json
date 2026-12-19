@@ -1,0 +1,37 @@
+{
+  "args_json": "<OUTPUT_DIR>/v0-*/args.json",
+  "resolved": {
+    "model": "<BASE_MODEL>",
+    "dataset": [
+      "<DATASET>"
+    ],
+    "rlhf_type": "dpo",
+    "tuner_type": "lora",
+    "lora_rank": 8,
+    "lora_alpha": 32.0,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "all-linear"
+    ],
+    "learning_rate": 5e-05,
+    "beta": 0.1,
+    "loss_type": "sigmoid",
+    "num_train_epochs": 1.0,
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 4,
+    "seed": 42,
+    "save_strategy": "steps",
+    "save_steps": 156.0,
+    "save_total_limit": 20,
+    "save_only_model": true,
+    "freeze_llm": false,
+    "freeze_vit": true,
+    "freeze_aligner": true,
+    "max_length": 32768,
+    "truncation_strategy": "right",
+    "gradient_checkpointing": true,
+    "attn_impl": "flash_attn",
+    "lr_scheduler_type": "cosine"
+  },
+  "notes": "Paths are placeholders; exact values passed by training/scripts/final_run_train_dpo30k.sh."
+}

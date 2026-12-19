@@ -1,0 +1,24 @@
+{
+  "python": "3.11.15",
+  "ms_swift": "4.6.2",
+  "upstream_base": "modelscope/ms-swift v4.6.2 (commit 4e79e7c13db1a17cd56b1bfc931c9b52e29f635)",
+  "torch": "2.10.0 (CUDA 12.8 build: 2.10.0+cu128, torch.cuda.is_available=True on 8 GPUs)",
+  "transformers": "5.6.2",
+  "peft": "0.22.0",
+  "accelerate": "1.13.0",
+  "trl": "0.29.1",
+  "datasets": "4.8.4",
+  "flash-attn": "2.8.3.post2",
+  "flash-linear-attention": "0.6.1",
+  "fla-core": "0.6.1",
+  "causal-conv1d": "1.7.0",
+  "safetensors": "0.7.0",
+  "tokenizers": "0.22.2",
+  "hardware_used": "8 x NVIDIA A100-SXM4-40GB (one node, NPROC_PER_NODE=8)",
+  "distributed": {
+    "NPROC_PER_NODE": 8,
+    "MASTER_PORT": 31615,
+    "global_batch_size": 32
+  },
+  "notes": "Training used the ms-swift 4.6.2 official package; 580/580 package files matched wheel RECORD sha256 (0 modifications). Full frozen dependency versions are in requirements-lock.txt."
+}

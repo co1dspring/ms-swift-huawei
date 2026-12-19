@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-12-18T22:38:37",
+  "package": "ms-swift 4.6.2",
+  "package_path": "<ENV>/lib/python3.11/site-packages/swift",
+  "dist_info": "<ENV>/lib/python3.11/site-packages/ms_swift-4.6.2.dist-info",
+  "record_py_files_checked": 580,
+  "record_mismatches": 0,
+  "record_mismatch_files": [],
+  "record_missing_files": 0,
+  "modified": false,
+  "py_mtime_min": "2026-12-16 14:54:42",
+  "py_mtime_max": "2026-12-16 14:54:43",
+  "conclusion": "No source modifications detected: all 580 swift package files match the installed wheel RECORD sha256 exactly; all .py files share the original install timestamp (2026-12-16 14:54:42-43), no post-install edits."
+}

@@ -1,5 +1,8 @@
 # SWIFT (Scalable lightWeight Infrastructure for Fine-Tuning)
 
+> **训练交付分支**：`training-30k-dpo-v4.6.2` 基于上游 ms-swift **v4.6.2**（commit `4e79e7c13db1a17cd56b1bfc931c9b52e29f635`），框架源码未修改；我们在 [`training/`](training/README.md) 中补充了 30K DPO 训练脚本、配置、数据与初始权重说明。`main` 分支跟踪上游开发版（`5.0.0.dev`）。
+
+
 <p align="center">
     <br>
     <img src="asset/banner.png"/>
